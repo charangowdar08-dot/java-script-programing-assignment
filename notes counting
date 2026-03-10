@@ -1,0 +1,48 @@
+let amt = Number(prompt("enter the amount"))
+
+if (amt > 500) {
+    let notes = Math.floor(amt / 500)
+    console.log(notes, ":---500")
+    amt -= (notes * 500)
+}
+if (amt > 200) {
+    let notes = Math.floor(amt / 200)
+    console.log(notes, ":---200")
+    amt -= (notes * 200)
+}
+if (amt > 100) {
+    let notes = Math.floor(amt / 100)
+    console.log(notes, ":---100")
+    amt -= (notes * 100)
+}
+if (amt > 50) {
+    let notes = Math.floor(amt / 50)
+    console.log(notes, ":---50")
+    amt -= (notes * 50)
+}
+if (amt > 20) {
+    let notes = Math.floor(amt / 20)
+    console.log(notes, ":---20")
+    amt -= (notes * 20)
+}
+if (amt > 10) {
+    let notes = Math.floor(amt / 10)
+    console.log(notes, ":---10")
+    amt -= (notes * 10)
+}
+if (amt > 5) {
+    let notes = Math.floor(amt / 5)
+    console.log(notes, ":---5")
+    amt -= (notes * 5)
+}
+if (amt > 2) {
+    let notes = Math.floor(amt / 2)
+    console.log(notes, ":---2")
+    amt -= (notes * 2)
+}
+if (amt > 1) {
+    let notes = Math.floor(amt / 1)
+    console.log(notes, ":---1")
+    amt -= (notes)
+} else if (amt <= 0 || isNaN(amt))
+    alert("enter proper input amount")
